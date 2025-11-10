@@ -1,0 +1,159 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Container */
+.container {
+    flex: 1;
+}
+
+/* Navbar styles */
+.navbar {
+    height: 5rem;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.fa-compass {
+    font-size: 3rem;
+    color: cadetblue;
+    transition: transform 0.3s ease;
+}
+
+.fa-compass:hover {
+    transform: rotate(360deg);
+}
+
+.nav-link {
+    color: #222222 !important;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: cadetblue !important;
+}
+
+/* Card styles */
+.card {
+    border: none !important;
+    margin-bottom: 2rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.card-img-top {
+    border-radius: 1rem !important;
+    width: 100% !important;
+    object-fit: cover !important;
+    transition: transform 0.3s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+.card-body {
+    padding: 0 !important;
+}
+
+/* Footer styles */
+footer {
+    margin-top: auto;
+}
+
+.f-info {
+    width: 100%;
+    background-color: #e0e4e7;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+.f-socials {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin: 1rem 0;
+}
+
+.f-socials i {
+    font-size: 1.5rem;
+    color: #495057;
+    transition: all 0.3s ease;
+}
+
+.f-socials i:hover {
+    color: cadetblue;
+    transform: translateY(-3px);
+}
+
+.f-brand {
+    width: 100%;
+    margin: 1rem 0;
+}
+
+.f-links {
+    display: flex;
+    gap: 1.5rem;
+    margin: 1rem 0;
+}
+
+.f-links a {
+    text-decoration: none;
+    color: #222222;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.f-links a:hover {
+    color: cadetblue;
+}
+
+.f-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -2px;
+    left: 0;
+    background-color: cadetblue;
+    transition: width 0.3s ease;
+}
+
+.f-links a:hover::after {
+    width: 100%;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0 1rem;
+    }
+    
+    .f-links {
+        gap: 1rem;
+    }
+    
+    .f-socials {
+        gap: 1rem;
+    }
+}
